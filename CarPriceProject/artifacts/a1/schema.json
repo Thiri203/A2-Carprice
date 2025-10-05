@@ -1,0 +1,16 @@
+{
+  "task": "regression",
+  "target": "price",
+  "target_transform": "log",
+  "feature_order": [
+    "engine",
+    "power",
+    "year"
+  ],
+  "numeric_cols": [
+    "engine",
+    "power",
+    "year"
+  ],
+  "categorical_cols": []
+}
